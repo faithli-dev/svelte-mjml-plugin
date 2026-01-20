@@ -1,0 +1,33 @@
+{
+  "name": "svelte-mjml-plugin",
+  "version": "0.1.1",
+  "description": "A Svelte preprocessor that compiles MJML to HTML while preserving Svelte logic syntax.",
+  "type": "module",
+  "main": "./mjml-preprocessor.js",
+  "exports": {
+    ".": {
+      "import": "./mjml-preprocessor.js"
+    }
+  },
+  "files": [
+    "mjml-preprocessor.js"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "faithli",
+  "license": "MIT",
+  "dependencies": {
+    "mjml": "^4.18.0"
+  },
+  "devDependencies": {
+    "mjml": "^4.18.0"
+  },
+  "keywords": [
+    "mjml",
+    "svelte",
+    "preprocessor",
+    "vite",
+    "email"
+  ]
+}
